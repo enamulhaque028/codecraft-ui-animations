@@ -1,0 +1,8 @@
+.DS_Store
+build/
+
+# The repository holds the code of the apps. How the videos are made stays on this computer.
+/tools/
+/*/video/
+/*/trailer/
+/*/music/
